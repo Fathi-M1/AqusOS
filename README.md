@@ -55,7 +55,3 @@ PHP + MySQL e-commerce site for AquaOS water-budget monitoring hardware kits. Pl
 8. `style: accessibility + polish`
 9. `docs: README setup and scope cuts`
 
-## Project docs
-
-- Architecture: `docs/aquaos-store-architecture.md`
-- Design guardrails: `docs/design.md`

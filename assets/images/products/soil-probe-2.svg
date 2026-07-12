@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<!-- Background -->
+<rect x="0" y="0" width="800" height="600" fill="#EAE2CE" />
+<g id="grid">
+  <path d="M20 0V600 M40 0V600 M60 0V600 M80 0V600 M100 0V600 M120 0V600 M140 0V600 M160 0V600 M180 0V600 M200 0V600 M220 0V600 M240 0V600 M260 0V600 M280 0V600 M300 0V600 M320 0V600 M340 0V600 M360 0V600 M380 0V600 M400 0V600 M420 0V600 M440 0V600 M460 0V600 M480 0V600 M500 0V600 M520 0V600 M540 0V600 M560 0V600 M580 0V600 M600 0V600 M620 0V600 M640 0V600 M660 0V600 M680 0V600 M700 0V600 M720 0V600 M740 0V600 M760 0V600 M780 0V600 M0 20H800 M0 40H800 M0 60H800 M0 80H800 M0 100H800 M0 120H800 M0 140H800 M0 160H800 M0 180H800 M0 200H800 M0 220H800 M0 240H800 M0 260H800 M0 280H800 M0 300H800 M0 320H800 M0 340H800 M0 360H800 M0 380H800 M0 400H800 M0 420H800 M0 440H800 M0 460H800 M0 480H800 M0 500H800 M0 520H800 M0 540H800 M0 560H800 M0 580H800" fill="none" stroke="#6E6759" stroke-width="1" opacity="0.15" />
+  <path d="M100 0V600 M200 0V600 M300 0V600 M400 0V600 M500 0V600 M600 0V600 M700 0V600 M0 100H800 M0 200H800 M0 300H800 M0 400H800 M0 500H800" fill="none" stroke="#6E6759" stroke-width="1" opacity="0.24" />
+</g>
+<!-- Main drawing -->
+<g id="soil-probe-install" font-family="'IBM Plex Mono', monospace" fill="none" stroke-linecap="square" stroke-linejoin="miter">
+  <line x1="130" y1="252" x2="650" y2="252" stroke="#1E2320" stroke-width="2" />
+  <path d="M130 282 H650 M130 312 H650 M130 342 H650 M130 372 H650 M130 402 H650" fill="none" stroke="#6E6759" stroke-width="1" opacity="0.35" />
+  <path d="M160 272 C210 248 250 286 300 262 C352 238 404 286 452 262 C510 230 566 282 626 258" fill="none" stroke="#6E6759" stroke-width="1" />
+  <rect x="392" y="184" width="36" height="58" fill="none" stroke="#1E2320" stroke-width="2" />
+  <line x1="410" y1="242" x2="410" y2="430" stroke="#1E2320" stroke-width="3" />
+  <line x1="404" y1="242" x2="404" y2="430" stroke="#1E2320" stroke-width="1" />
+  <line x1="416" y1="242" x2="416" y2="430" stroke="#1E2320" stroke-width="1" />
+  <path d="M410 285 C370 316 374 382 410 410 C448 378 450 318 410 285" fill="none" stroke="#1D6B78" stroke-width="2" opacity="0.85" />
+  <line x1="500" y1="252" x2="500" y2="430" stroke="#6E6759" stroke-width="1" />
+  <line x1="492" y1="252" x2="508" y2="252" stroke="#6E6759" stroke-width="1" />
+  <line x1="492" y1="296" x2="508" y2="296" stroke="#6E6759" stroke-width="1" />
+  <line x1="492" y1="341" x2="508" y2="341" stroke="#6E6759" stroke-width="1" />
+  <line x1="492" y1="385" x2="508" y2="385" stroke="#6E6759" stroke-width="1" />
+  <line x1="492" y1="430" x2="508" y2="430" stroke="#6E6759" stroke-width="1" />
+  <path d="M428 198 C462 165 510 178 546 140" fill="none" stroke="#1E2320" stroke-width="2" />
+</g>
+<!-- Dimensions and callouts -->
+<g id="annotations" font-family="'IBM Plex Mono', monospace">
+  <text x="134" y="240" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">SOIL SURFACE</text>
+  <text x="516" y="256" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#6E6759" text-anchor="start">0 cm</text>
+  <text x="516" y="300" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#6E6759" text-anchor="start">10</text>
+  <text x="516" y="345" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#6E6759" text-anchor="start">20</text>
+  <text x="516" y="389" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#6E6759" text-anchor="start">30</text>
+  <text x="516" y="434" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#6E6759" text-anchor="start">40 cm</text>
+  <line x1="500" y1="252" x2="470" y2="252" stroke="#6E6759" stroke-width="1" />
+<line x1="500" y1="430" x2="470" y2="430" stroke="#6E6759" stroke-width="1" />
+<line x1="470" y1="252" x2="470" y2="430" stroke="#6E6759" stroke-width="1" />
+<polygon points="470,252 466.0,244 474.0,244" fill="#6E6759" />
+<polygon points="470,430 466.0,438 474.0,438" fill="#6E6759" />
+<text x="460" y="341.0" font-family="'IBM Plex Mono', monospace" font-size="14" fill="#6E6759" text-anchor="middle" transform="rotate(-90 460 341.0)">0-40 cm</text>
+  <circle cx="410" cy="350" r="4" fill="#6E6759" stroke="#6E6759" stroke-width="1" />
+<line x1="410" y1="350" x2="268" y2="380" stroke="#6E6759" stroke-width="1" />
+<text x="260" y="385" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="end">moisture zone</text>
+  <circle cx="404" cy="430" r="4" fill="#B8622E" stroke="#B8622E" stroke-width="1" />
+<line x1="404" y1="430" x2="316" y2="456" stroke="#B8622E" stroke-width="1" />
+<text x="308" y="461" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#B8622E" text-anchor="end">vertical probe insert</text>
+  <text x="260" y="126" font-family="'IBM Plex Mono', monospace" font-size="14" fill="#6E6759" text-anchor="start">INSTALL DIAGRAM</text>
+</g>
+<!-- Title block -->
+<g id="title-block" font-family="'IBM Plex Mono', monospace">
+  <rect x="540" y="490" width="230" height="90" fill="none" stroke="#1E2320" stroke-width="2" />
+  <line x1="540" y1="516" x2="770" y2="516" stroke="#1E2320" stroke-width="1" />
+  <line x1="626" y1="490" x2="626" y2="580" stroke="#1E2320" stroke-width="1" />
+  <text x="552" y="508" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">SKU</text>
+  <text x="638" y="508" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">AOS-SOIL-01</text>
+  <text x="552" y="535" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">ITEM</text>
+  <text x="638" y="535" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">Probe Install</text>
+  <text x="552" y="555" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">DIM</text>
+  <text x="638" y="555" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">180 x 12 dia</text>
+  <text x="552" y="573" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#1E2320" text-anchor="start">AquaOS</text>
+  <text x="456" y="573" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#6E6759" text-anchor="start">SCALE / MM</text>
+</g>
+</svg>

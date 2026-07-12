@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 80" role="img" aria-label="AquaOS">
+  <path fill="none" stroke="#1E2320" stroke-width="3.5" stroke-linejoin="round"
+    d="M32 6 L54 34 L50 74 L14 74 L10 34 Z"/>
+  <clipPath id="logoFillClip">
+    <path d="M32 10 L50 36 L47 70 L17 70 L14 36 Z"/>
+  </clipPath>
+  <g clip-path="url(#logoFillClip)">
+    <rect x="0" y="40" width="64" height="40" fill="#1D6B78"/>
+    <path d="M0 40 Q16 36 32 40 T64 40 L64 44 Q48 48 32 44 T0 44 Z" fill="#1D6B78"/>
+  </g>
+</svg>

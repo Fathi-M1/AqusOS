@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<!-- Background -->
+<rect x="0" y="0" width="800" height="600" fill="#EAE2CE" />
+<!-- SKU label -->
+<g id="sku-label">
+  <text x="54" y="62" font-family="'IBM Plex Mono', monospace" font-size="18" fill="#1E2320" text-anchor="start" font-weight="700">AOS-FIELD-01</text>
+  <text x="54" y="86" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">FIELD KIT / ANGLE 01</text>
+  <line x1="54" y1="100" x2="224" y2="100" stroke="#6E6759" stroke-width="1" />
+</g>
+<!-- Contact shadow -->
+<g id="contact-shadow">
+  <path d="M190 461.0 C238 430 600 430 648 461.0 C600 492 238 492 190 461.0 Z" fill="#6E6759" stroke="none" opacity="0.24" />
+</g>
+<!-- Product render -->
+<g id="field-kit-angle-1" stroke-linecap="square" stroke-linejoin="miter">
+  <polygon points="218,188 538,218 538,388 218,356" fill="#1D6B78" stroke="#1E2320" stroke-width="3" />
+  <polygon points="218,188 292,144 612,174 538,218" fill="#1D6B78" stroke="#1E2320" stroke-width="3" opacity="0.82" />
+  <polygon points="538,218 612,174 612,344 538,388" fill="#1D6B78" stroke="#1E2320" stroke-width="3" opacity="0.68" />
+  <rect x="300" y="242" width="132" height="54" fill="#EAE2CE" stroke="#1E2320" stroke-width="3" />
+  <line x1="318" y1="262" x2="412" y2="262" stroke="#6E6759" stroke-width="2" />
+  <line x1="318" y1="278" x2="388" y2="278" stroke="#6E6759" stroke-width="2" />
+  <circle cx="466" cy="270" r="12" fill="#EAE2CE" stroke="#1D6B78" stroke-width="3" />
+  <circle cx="502" cy="274" r="9" fill="#EAE2CE" stroke="#6E6759" stroke-width="2" />
+  <line x1="350" y1="148" x2="340" y2="84" stroke="#1E2320" stroke-width="4" />
+  <line x1="340" y1="84" x2="340" y2="48" stroke="#1E2320" stroke-width="3" />
+  <circle cx="340" cy="40" r="7" fill="#EAE2CE" stroke="#1E2320" stroke-width="3" />
+  <rect x="596" y="242" width="58" height="24" fill="#9A9488" stroke="#1E2320" stroke-width="3" />
+  <rect x="596" y="304" width="58" height="24" fill="#9A9488" stroke="#1E2320" stroke-width="3" />
+  <circle cx="655" cy="254" r="16" fill="#EAE2CE" stroke="#9A9488" stroke-width="4" />
+  <circle cx="655" cy="316" r="16" fill="#EAE2CE" stroke="#9A9488" stroke-width="4" />
+  <text x="248" y="408" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">SEALED ABS / 0.1-8 LPM</text>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<!-- Background -->
+<rect x="0" y="0" width="800" height="600" fill="#EAE2CE" />
+<!-- SKU label -->
+<g id="sku-label">
+  <text x="54" y="62" font-family="'IBM Plex Mono', monospace" font-size="18" fill="#1E2320" text-anchor="start" font-weight="700">AOS-BENCH-01</text>
+  <text x="54" y="86" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">BENCH KIT / ANGLE 02</text>
+  <line x1="54" y1="100" x2="224" y2="100" stroke="#6E6759" stroke-width="1" />
+</g>
+<!-- Contact shadow -->
+<g id="contact-shadow">
+  <path d="M188 453.0 C236 422 592 422 640 453.0 C592 484 236 484 188 453.0 Z" fill="#6E6759" stroke="none" opacity="0.24" />
+</g>
+<!-- Product render -->
+<g id="bench-kit-open-top" stroke-linecap="square" stroke-linejoin="miter">
+  <polygon points="198,246 500,276 610,202 308,172" fill="#C4744A" stroke="#1E2320" stroke-width="3" />
+  <polygon points="198,246 500,276 500,380 198,346" fill="#C4744A" stroke="#1E2320" stroke-width="3" opacity="0.88" />
+  <polygon points="500,276 610,202 610,306 500,380" fill="#C4744A" stroke="#1E2320" stroke-width="3" opacity="0.7" />
+  <polygon points="236,252 486,276 566,222 316,198" fill="#EAE2CE" stroke="#1E2320" stroke-width="2" opacity="0.75" />
+  <polygon points="292,258 430,272 474,242 336,228" fill="#1D6B78" stroke="#1E2320" stroke-width="3" />
+  <line x1="314" y1="252" x2="412" y2="262" stroke="#6E6759" stroke-width="2" />
+  <line x1="330" y1="270" x2="398" y2="248" stroke="#6E6759" stroke-width="2" />
+  <rect x="354" y="264" width="46" height="22" fill="#EAE2CE" stroke="#1E2320" stroke-width="2" />
+  <circle cx="432" cy="250" r="14" fill="#EAE2CE" stroke="#6E6759" stroke-width="2" />
+  <rect x="338" y="342" width="86" height="20" fill="#B8622E" stroke="#1E2320" stroke-width="3" />
+  <line x1="354" y1="352" x2="408" y2="352" stroke="#1E2320" stroke-width="2" />
+  <text x="260" y="416" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">COVER REMOVED / USB-C FRONT</text>
+</g>
+</svg>

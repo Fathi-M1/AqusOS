@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<!-- Background -->
+<rect x="0" y="0" width="800" height="600" fill="#EAE2CE" />
+<!-- SKU label -->
+<g id="sku-label">
+  <text x="54" y="62" font-family="'IBM Plex Mono', monospace" font-size="18" fill="#1E2320" text-anchor="start" font-weight="700">AOS-SOIL-01</text>
+  <text x="54" y="86" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">SOIL PROBE / ANGLE 02</text>
+  <line x1="54" y1="100" x2="224" y2="100" stroke="#6E6759" stroke-width="1" />
+</g>
+<!-- Contact shadow -->
+<g id="contact-shadow">
+  <path d="M178 472.0 C226 440 590 440 638 472.0 C590 504 226 504 178 472.0 Z" fill="#6E6759" stroke="none" opacity="0.2" />
+</g>
+<!-- Product render -->
+<g id="soil-probe-context-angle" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M146 412 C226 342 312 382 386 350 C476 312 560 354 652 406 L652 456 L146 456 Z" fill="#6E6759" stroke="#1E2320" stroke-width="3" opacity="0.42" />
+  <path d="M160 410 C218 386 260 424 314 394 C370 364 434 414 492 380 C548 346 594 392 636 402" fill="none" stroke="#1E2320" stroke-width="2" opacity="0.55" />
+  <path d="M454 318 L386 446" fill="none" stroke="#9A9488" stroke-width="10" />
+  <path d="M454 318 L386 446" fill="none" stroke="#1E2320" stroke-width="2" opacity="0.8" />
+  <polygon points="448,284 492,306 462,340 418,318" fill="#B8622E" stroke="#1E2320" stroke-width="3" />
+  <path d="M488 294 C520 260 574 276 618 230" fill="none" stroke="#1E2320" stroke-width="3" />
+  <circle cx="388" cy="440" r="64" fill="#1D6B78" stroke="#1D6B78" stroke-width="2" opacity="0.18" />
+  <circle cx="388" cy="440" r="36" fill="#1D6B78" stroke="#1D6B78" stroke-width="2" opacity="0.24" />
+  <text x="238" y="492" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">MOISTURE HALO / ANGLED INSERT</text>
+</g>
+</svg>

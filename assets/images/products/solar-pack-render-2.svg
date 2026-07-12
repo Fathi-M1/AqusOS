@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<!-- Background -->
+<rect x="0" y="0" width="800" height="600" fill="#EAE2CE" />
+<!-- SKU label -->
+<g id="sku-label">
+  <text x="54" y="62" font-family="'IBM Plex Mono', monospace" font-size="18" fill="#1E2320" text-anchor="start" font-weight="700">AOS-SOLAR-01</text>
+  <text x="54" y="86" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">SOLAR PACK / ANGLE 02</text>
+  <line x1="54" y1="100" x2="224" y2="100" stroke="#6E6759" stroke-width="1" />
+</g>
+<!-- Contact shadow -->
+<g id="contact-shadow">
+  <path d="M162 465.0 C210 434 598 434 646 465.0 C598 496 210 496 162 465.0 Z" fill="#6E6759" stroke="none" opacity="0.24" />
+</g>
+<!-- Product render -->
+<g id="solar-pack-rear-angle" stroke-linecap="square" stroke-linejoin="miter">
+  <polygon points="172,168 604,200 638,420 206,388" fill="#8C8B84" stroke="#1E2320" stroke-width="3" />
+  <polygon points="204,198 576,224 602,382 230,356" fill="#1E2320" stroke="#1E2320" stroke-width="3" />
+  <line x1="260" y1="202" x2="284" y2="362" stroke="#6E6759" stroke-width="1" opacity="0.62" />
+  <line x1="344" y1="208" x2="368" y2="368" stroke="#6E6759" stroke-width="1" opacity="0.62" />
+  <line x1="428" y1="214" x2="452" y2="374" stroke="#6E6759" stroke-width="1" opacity="0.62" />
+  <line x1="512" y1="220" x2="536" y2="380" stroke="#6E6759" stroke-width="1" opacity="0.62" />
+  <line x1="220" y1="246" x2="590" y2="272" stroke="#6E6759" stroke-width="1" opacity="0.62" />
+  <line x1="226" y1="292" x2="596" y2="318" stroke="#6E6759" stroke-width="1" opacity="0.62" />
+  <line x1="232" y1="338" x2="602" y2="364" stroke="#6E6759" stroke-width="1" opacity="0.62" />
+  <polygon points="368,236 430,240 430,430 368,426" fill="#B8622E" stroke="#1E2320" stroke-width="3" />
+  <rect x="318" y="426" width="166" height="38" fill="#8C8B84" stroke="#1E2320" stroke-width="3" />
+  <rect x="462" y="284" width="138" height="70" fill="#8C8B84" stroke="#1E2320" stroke-width="3" />
+  <text x="478" y="326" font-family="'IBM Plex Mono', monospace" font-size="17" fill="#1E2320" text-anchor="start" font-weight="700">12Ah</text>
+  <text x="478" y="346" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#1E2320" text-anchor="start">LiFePO4</text>
+  <path d="M462 320 C434 306 424 278 414 242" fill="none" stroke="#1E2320" stroke-width="3" />
+  <text x="258" y="498" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">REAR BRACKET / BATTERY PACK</text>
+</g>
+</svg>

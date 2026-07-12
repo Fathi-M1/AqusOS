@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96" width="80" height="96">
+  <defs>
+    <clipPath id="dropClip">
+      <path d="M40 14 C40 14 60 42 60 56 C60 70 52 82 40 82 C28 82 20 70 20 56 C20 42 40 14 40 14 Z"/>
+    </clipPath>
+  </defs>
+  <path fill="none" stroke="{{STROKE}}" stroke-width="3.5" stroke-linejoin="round"
+    d="M40 8 C40 8 64 40 64 58 C64 74 54 88 40 88 C26 88 16 74 16 58 C16 40 40 8 40 8 Z"/>
+  <g clip-path="url(#dropClip)">
+    <rect x="0" y="48" width="80" height="48" fill="#1D6B78"/>
+    <path d="M0 48 Q20 44 40 48 T80 48 L80 53 Q60 57 40 53 T0 53 Z" fill="#1D6B78"/>
+  </g>
+</svg>

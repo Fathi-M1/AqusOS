@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<!-- Background -->
+<rect x="0" y="0" width="800" height="600" fill="#EAE2CE" />
+<g id="grid">
+  <path d="M20 0V600 M40 0V600 M60 0V600 M80 0V600 M100 0V600 M120 0V600 M140 0V600 M160 0V600 M180 0V600 M200 0V600 M220 0V600 M240 0V600 M260 0V600 M280 0V600 M300 0V600 M320 0V600 M340 0V600 M360 0V600 M380 0V600 M400 0V600 M420 0V600 M440 0V600 M460 0V600 M480 0V600 M500 0V600 M520 0V600 M540 0V600 M560 0V600 M580 0V600 M600 0V600 M620 0V600 M640 0V600 M660 0V600 M680 0V600 M700 0V600 M720 0V600 M740 0V600 M760 0V600 M780 0V600 M0 20H800 M0 40H800 M0 60H800 M0 80H800 M0 100H800 M0 120H800 M0 140H800 M0 160H800 M0 180H800 M0 200H800 M0 220H800 M0 240H800 M0 260H800 M0 280H800 M0 300H800 M0 320H800 M0 340H800 M0 360H800 M0 380H800 M0 400H800 M0 420H800 M0 440H800 M0 460H800 M0 480H800 M0 500H800 M0 520H800 M0 540H800 M0 560H800 M0 580H800" fill="none" stroke="#6E6759" stroke-width="1" opacity="0.15" />
+  <path d="M100 0V600 M200 0V600 M300 0V600 M400 0V600 M500 0V600 M600 0V600 M700 0V600 M0 100H800 M0 200H800 M0 300H800 M0 400H800 M0 500H800" fill="none" stroke="#6E6759" stroke-width="1" opacity="0.24" />
+</g>
+<!-- Main drawing -->
+<g id="field-kit-front-3-4" font-family="'IBM Plex Mono', monospace" fill="none" stroke-linecap="square" stroke-linejoin="miter">
+  <polygon points="240,170 545,200 545,395 240,360" fill="none" stroke="#1E2320" stroke-width="2" />
+  <polygon points="240,170 300,125 605,155 545,200" fill="none" stroke="#1E2320" stroke-width="2" />
+  <polygon points="545,200 605,155 605,350 545,395" fill="none" stroke="#1E2320" stroke-width="2" />
+  <rect x="290" y="225" width="132" height="54" fill="none" stroke="#1E2320" stroke-width="2" />
+  <line x1="304" y1="244" x2="408" y2="254" stroke="#6E6759" stroke-width="1" />
+  <line x1="304" y1="260" x2="384" y2="268" stroke="#6E6759" stroke-width="1" />
+  <circle cx="455" cy="255" r="9" fill="none" stroke="#1D6B78" stroke-width="2" />
+  <circle cx="485" cy="258" r="9" fill="none" stroke="#6E6759" stroke-width="2" />
+  <line x1="352" y1="130" x2="342" y2="76" stroke="#1E2320" stroke-width="3" />
+  <line x1="342" y1="76" x2="342" y2="44" stroke="#1E2320" stroke-width="2" />
+  <circle cx="342" cy="38" r="6" fill="none" stroke="#1E2320" stroke-width="2" />
+  <rect x="592" y="226" width="48" height="22" fill="none" stroke="#1E2320" stroke-width="2" />
+  <rect x="592" y="288" width="48" height="22" fill="none" stroke="#1E2320" stroke-width="2" />
+  <circle cx="642" cy="237" r="15" fill="none" stroke="#1D6B78" stroke-width="2" />
+  <circle cx="642" cy="299" r="15" fill="none" stroke="#1D6B78" stroke-width="2" />
+  <line x1="605" y1="237" x2="642" y2="237" stroke="#1D6B78" stroke-width="2" />
+  <line x1="605" y1="299" x2="642" y2="299" stroke="#1D6B78" stroke-width="2" />
+  <circle cx="270" cy="197" r="8" fill="none" stroke="#6E6759" stroke-width="1" />
+  <circle cx="515" cy="225" r="8" fill="none" stroke="#6E6759" stroke-width="1" />
+  <circle cx="270" cy="335" r="8" fill="none" stroke="#6E6759" stroke-width="1" />
+  <circle cx="515" cy="365" r="8" fill="none" stroke="#6E6759" stroke-width="1" />
+</g>
+<!-- Dimensions and callouts -->
+<g id="annotations" font-family="'IBM Plex Mono', monospace">
+  <line x1="240" y1="395" x2="240" y2="432" stroke="#6E6759" stroke-width="1" />
+<line x1="545" y1="395" x2="545" y2="432" stroke="#6E6759" stroke-width="1" />
+<line x1="240" y1="432" x2="545" y2="432" stroke="#6E6759" stroke-width="1" />
+<polygon points="240,432 232,428.0 232,436.0" fill="#6E6759" />
+<polygon points="545,432 553,428.0 553,436.0" fill="#6E6759" />
+<text x="392.5" y="424" font-family="'IBM Plex Mono', monospace" font-size="14" fill="#6E6759" text-anchor="middle">420 mm</text>
+  <line x1="240" y1="170" x2="190" y2="170" stroke="#6E6759" stroke-width="1" />
+<line x1="240" y1="360" x2="190" y2="360" stroke="#6E6759" stroke-width="1" />
+<line x1="190" y1="170" x2="190" y2="360" stroke="#6E6759" stroke-width="1" />
+<polygon points="190,170 186.0,162 194.0,162" fill="#6E6759" />
+<polygon points="190,360 186.0,368 194.0,368" fill="#6E6759" />
+<text x="180" y="265.0" font-family="'IBM Plex Mono', monospace" font-size="14" fill="#6E6759" text-anchor="middle" transform="rotate(-90 180 265.0)">280 mm</text>
+  <circle cx="342" cy="76" r="4" fill="#B8622E" stroke="#B8622E" stroke-width="1" />
+<line x1="342" y1="76" x2="260" y2="70" stroke="#B8622E" stroke-width="1" />
+<text x="252" y="75" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#B8622E" text-anchor="end">LoRa 915 MHz antenna</text>
+  <circle cx="360" cy="251" r="4" fill="#6E6759" stroke="#6E6759" stroke-width="1" />
+<line x1="360" y1="251" x2="232" y2="260" stroke="#6E6759" stroke-width="1" />
+<text x="240" y="265" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">status display</text>
+  <circle cx="642" cy="237" r="4" fill="#6E6759" stroke="#6E6759" stroke-width="1" />
+<line x1="642" y1="237" x2="690" y2="228" stroke="#6E6759" stroke-width="1" />
+<text x="698" y="233" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">stainless flow fittings</text>
+  <text x="265" y="394" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">SEALED UV ABS ENCLOSURE</text>
+</g>
+<!-- Title block -->
+<g id="title-block" font-family="'IBM Plex Mono', monospace">
+  <rect x="540" y="490" width="230" height="90" fill="none" stroke="#1E2320" stroke-width="2" />
+  <line x1="540" y1="516" x2="770" y2="516" stroke="#1E2320" stroke-width="1" />
+  <line x1="626" y1="490" x2="626" y2="580" stroke="#1E2320" stroke-width="1" />
+  <text x="552" y="508" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">SKU</text>
+  <text x="638" y="508" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">AOS-FIELD-01</text>
+  <text x="552" y="535" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">ITEM</text>
+  <text x="638" y="535" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">Field Kit</text>
+  <text x="552" y="555" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">DIM</text>
+  <text x="638" y="555" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">420 x 280 x 95</text>
+  <text x="552" y="573" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#1E2320" text-anchor="start">AquaOS</text>
+  <text x="456" y="573" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#6E6759" text-anchor="start">SCALE / MM</text>
+</g>
+</svg>

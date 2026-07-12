@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<!-- Background -->
+<rect x="0" y="0" width="800" height="600" fill="#EAE2CE" />
+<g id="grid">
+  <path d="M20 0V600 M40 0V600 M60 0V600 M80 0V600 M100 0V600 M120 0V600 M140 0V600 M160 0V600 M180 0V600 M200 0V600 M220 0V600 M240 0V600 M260 0V600 M280 0V600 M300 0V600 M320 0V600 M340 0V600 M360 0V600 M380 0V600 M400 0V600 M420 0V600 M440 0V600 M460 0V600 M480 0V600 M500 0V600 M520 0V600 M540 0V600 M560 0V600 M580 0V600 M600 0V600 M620 0V600 M640 0V600 M660 0V600 M680 0V600 M700 0V600 M720 0V600 M740 0V600 M760 0V600 M780 0V600 M0 20H800 M0 40H800 M0 60H800 M0 80H800 M0 100H800 M0 120H800 M0 140H800 M0 160H800 M0 180H800 M0 200H800 M0 220H800 M0 240H800 M0 260H800 M0 280H800 M0 300H800 M0 320H800 M0 340H800 M0 360H800 M0 380H800 M0 400H800 M0 420H800 M0 440H800 M0 460H800 M0 480H800 M0 500H800 M0 520H800 M0 540H800 M0 560H800 M0 580H800" fill="none" stroke="#6E6759" stroke-width="1" opacity="0.15" />
+  <path d="M100 0V600 M200 0V600 M300 0V600 M400 0V600 M500 0V600 M600 0V600 M700 0V600 M0 100H800 M0 200H800 M0 300H800 M0 400H800 M0 500H800" fill="none" stroke="#6E6759" stroke-width="1" opacity="0.24" />
+</g>
+<!-- Main drawing -->
+<g id="solar-pack-side" font-family="'IBM Plex Mono', monospace" fill="none" stroke-linecap="square" stroke-linejoin="miter">
+  <polygon points="230,218 584,258 578,282 224,242" fill="none" stroke="#1E2320" stroke-width="2" />
+  <line x1="232" y1="226" x2="580" y2="266" stroke="#6E6759" stroke-width="1" />
+  <polygon points="396,276 430,280 430,430 396,430" fill="none" stroke="#B8622E" stroke-width="2" />
+  <rect x="354" y="430" width="118" height="34" fill="none" stroke="#B8622E" stroke-width="2" />
+  <line x1="413" y1="464" x2="413" y2="512" stroke="#B8622E" stroke-width="2" />
+  <rect x="498" y="350" width="112" height="56" fill="none" stroke="#1E2320" stroke-width="2" />
+  <line x1="514" y1="372" x2="594" y2="372" stroke="#6E6759" stroke-width="1" />
+  <line x1="514" y1="388" x2="564" y2="388" stroke="#6E6759" stroke-width="1" />
+  <path d="M498 378 C470 360 446 342 428 286" fill="none" stroke="#1E2320" stroke-width="2" />
+  <path d="M610 378 C648 372 664 348 686 324" fill="none" stroke="#6E6759" stroke-width="1" />
+</g>
+<!-- Dimensions and callouts -->
+<g id="annotations" font-family="'IBM Plex Mono', monospace">
+  <line x1="584" y1="258" x2="620" y2="258" stroke="#6E6759" stroke-width="1" />
+<line x1="584" y1="282" x2="620" y2="282" stroke="#6E6759" stroke-width="1" />
+<line x1="620" y1="258" x2="620" y2="282" stroke="#6E6759" stroke-width="1" />
+<polygon points="620,258 616.0,250 624.0,250" fill="#6E6759" />
+<polygon points="620,282 616.0,290 624.0,290" fill="#6E6759" />
+<text x="610" y="270.0" font-family="'IBM Plex Mono', monospace" font-size="14" fill="#6E6759" text-anchor="middle" transform="rotate(-90 610 270.0)">25 mm</text>
+  <line x1="230" y1="218" x2="230" y2="184" stroke="#6E6759" stroke-width="1" />
+<line x1="584" y1="218" x2="584" y2="184" stroke="#6E6759" stroke-width="1" />
+<line x1="230" y1="184" x2="584" y2="184" stroke="#6E6759" stroke-width="1" />
+<polygon points="230,184 222,180.0 222,188.0" fill="#6E6759" />
+<polygon points="584,184 592,180.0 592,188.0" fill="#6E6759" />
+<text x="407.0" y="176" font-family="'IBM Plex Mono', monospace" font-size="14" fill="#6E6759" text-anchor="middle">480 mm panel</text>
+  <circle cx="430" cy="364" r="4" fill="#B8622E" stroke="#B8622E" stroke-width="1" />
+<line x1="430" y1="364" x2="520" y2="300" stroke="#B8622E" stroke-width="1" />
+<text x="528" y="305" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#B8622E" text-anchor="start">pole bracket</text>
+  <circle cx="554" cy="378" r="4" fill="#6E6759" stroke="#6E6759" stroke-width="1" />
+<line x1="554" y1="378" x2="664" y2="392" stroke="#6E6759" stroke-width="1" />
+<text x="672" y="397" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">12 Ah LiFePO4 battery</text>
+  <circle cx="230" cy="226" r="4" fill="#6E6759" stroke="#6E6759" stroke-width="1" />
+<line x1="230" y1="226" x2="132" y2="194" stroke="#6E6759" stroke-width="1" />
+<text x="124" y="199" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="end">tempered glass face</text>
+  <text x="286" y="150" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">SIDE PROFILE - 72 h BUFFER</text>
+</g>
+<!-- Title block -->
+<g id="title-block" font-family="'IBM Plex Mono', monospace">
+  <rect x="540" y="490" width="230" height="90" fill="none" stroke="#1E2320" stroke-width="2" />
+  <line x1="540" y1="516" x2="770" y2="516" stroke="#1E2320" stroke-width="1" />
+  <line x1="626" y1="490" x2="626" y2="580" stroke="#1E2320" stroke-width="1" />
+  <text x="552" y="508" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">SKU</text>
+  <text x="638" y="508" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">AOS-SOLAR-01</text>
+  <text x="552" y="535" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">ITEM</text>
+  <text x="638" y="535" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">Solar Side</text>
+  <text x="552" y="555" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">DIM</text>
+  <text x="638" y="555" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1E2320" text-anchor="start">480 x 320 x 25</text>
+  <text x="552" y="573" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#1E2320" text-anchor="start">AquaOS</text>
+  <text x="456" y="573" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#6E6759" text-anchor="start">SCALE / MM</text>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<!-- Background -->
+<rect x="0" y="0" width="800" height="600" fill="#EAE2CE" />
+<!-- SKU label -->
+<g id="sku-label">
+  <text x="54" y="62" font-family="'IBM Plex Mono', monospace" font-size="18" fill="#1E2320" text-anchor="start" font-weight="700">AOS-SOIL-01</text>
+  <text x="54" y="86" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">SOIL PROBE / ANGLE 01</text>
+  <line x1="54" y1="100" x2="224" y2="100" stroke="#6E6759" stroke-width="1" />
+</g>
+<!-- Contact shadow -->
+<g id="contact-shadow">
+  <path d="M248 450.0 C296 424 500 424 548 450.0 C500 476 296 476 248 450.0 Z" fill="#6E6759" stroke="none" opacity="0.24" />
+</g>
+<!-- Product render -->
+<g id="soil-probe-angle-1" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M408 178 C432 126 492 134 540 82" fill="none" stroke="#1E2320" stroke-width="3" />
+  <rect x="378" y="166" width="54" height="52" fill="#B8622E" stroke="#1E2320" stroke-width="3" />
+  <line x1="405" y1="218" x2="405" y2="424" stroke="#9A9488" stroke-width="8" />
+  <line x1="396" y1="218" x2="396" y2="424" stroke="#1E2320" stroke-width="2" opacity="0.75" />
+  <line x1="414" y1="218" x2="414" y2="424" stroke="#1E2320" stroke-width="2" opacity="0.75" />
+  <polygon points="396,424 414,424 405,452" fill="#9A9488" stroke="#1E2320" stroke-width="3" />
+  <text x="290" y="404" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#6E6759" text-anchor="start">316 SHAFT / EPOXY HEAD</text>
+</g>
+</svg>

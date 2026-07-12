@@ -1,0 +1,12 @@
+# OS / editor junk
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# Planning docs - never push this folder
+docs/
+
+#Block ALL markdown except the project README
+*.md
+!README.md
